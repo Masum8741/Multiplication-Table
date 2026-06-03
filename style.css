@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+}
+
+.Multiplication{
+    width: 500px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+.table{
+    background-color: white;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+h1{
+    margin-bottom: 15px;
+}
+
+input{
+    width: 200px;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.btn{
+    padding: 8px 15px;
+    background-color: rgb(176, 17, 144);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: darkgreen;
+}
+
+#display{
+    margin-top: 20px;
+    background-color: white;
+    padding: 15px;
+    border: 1px solid black;
+    text-align: left;
+    height: 400px;
+}
